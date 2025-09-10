@@ -1,0 +1,16 @@
+# Python Educational Chatbot Dependencies
+
+# FastAPI framework for building APIs
+fastapi==0.104.1
+
+# ASGI server for running FastAPI
+uvicorn[standard]==0.24.0
+
+# Google Generative AI (Gemini) SDK
+google-generativeai==0.3.2
+
+# For handling multipart form data
+python-multipart==0.0.6
+
+# Additional dependencies for production (optional)
+# python-dotenv==1.0.0  # For loading environment variables from .env file
